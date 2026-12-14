@@ -344,3 +344,5 @@ h1,h2,h3,h4,p{margin:0}
 .btn-square:not(.disabled):hover{background:transparent;color:var(--ink);text-decoration-color:var(--ink)}
 /* Art portfolio -> green */
 .btn-art:hover{background:#4C7555}
+/* Header spans the full width, like the original */
+.site-header .wrap{max-width:none;padding:0 3.5%}
