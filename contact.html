@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONTACT | MinnieYuan</title>
+<meta name="description" content="Minnie Yuan — behavioral research, AI, consumer behavior, product & UX.">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23A52F55'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Minnie Yuan</span>
+      <span class="brand-sep">/</span>
+      <span class="brand-sub">Research &amp; Strategy</span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">ABOUT ME</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="http://www.linkedin.com/in/minnieyuan" target="_blank" rel="noopener">RESUME</a>
+      <a href="contact.html" class="active" aria-current="page">CONTACT</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="contact">
+  <div class="wrap">
+    <h1>Let's talk</h1>
+    <div class="contact-card">
+      <div class="contact-icons">
+        <a href="http://www.linkedin.com/in/minnieyuan" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/img/linkedin.png" alt="LinkedIn"></a>
+        <a href="mailto:htyuan@umich.edu" aria-label="Email"><img src="assets/img/email.png" alt="Email"></a>
+      </div>
+      <form id="contact-form" data-to="htyuan@umich.edu" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="first">First Name *</label><input id="first" name="first" required autocomplete="given-name"></div>
+          <div class="field"><label for="last">Last Name *</label><input id="last" name="last" required autocomplete="family-name"></div>
+          <div class="field full"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field full"><label for="subject">Subject</label><input id="subject" name="subject"></div>
+          <div class="field full"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea></div>
+        </div>
+        <button class="send" type="submit">Send</button>
+        <p class="form-note" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <p>© 2026 by Minnie Yuan.<br>All rights reserved.</p>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
